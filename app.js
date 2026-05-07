@@ -1,4 +1,4 @@
-const API_URL = "https://script.google.com/macros/s/AKfycbx4DKPQ9ykHaTb6AWI92A8IeV1HBp6RtxzNkjnsl3hFhonWBhAa20coEKIWRI_5vi_F/exec";
+const API_URL = "https://script.google.com/macros/s/AKfycbzLgliEvVXfz9XeMpvcFYhHNqofIFMEdTtHtGDIUbAQYw8xOwlCZqjP_aI6yjVIu3C-/exec";
 
 let allCards = [];
 let pendingUpdates = new Map();
